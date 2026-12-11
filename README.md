@@ -26,8 +26,32 @@ I replace the manual repetitive work with reliable AI-powered automation workflo
 | **[Multimodal Reel Automation](https://github.com/itsleonforshort/multimodal-reel-automation)** | Turns still images into AI talking-video reels in unattended batches. Works with 4 video models and has a built-in spending limit. | 15+ hours a week | n8n, Higgsfield, Google Drive |
 | **[FTSE 100 Weather Report](https://github.com/itsleonforshort/ftse100-weather-report)** | A daily report on all 100 FTSE companies, with the weather at each top company's head office. 4 workflows, including a watchdog that checks the report arrived. | 15+ hours a week | n8n, 6 public data APIs |
 | **[Skin Theory Website](https://github.com/itsleonforshort/skin-theory-website)** | A brand storefront for a skincare line. | Not applicable | React, TypeScript, Vite, Tailwind |
+| **[CLK: Check, Learn, Keep](https://github.com/itsleonforshort/clk)** | A Claude Code plugin that gives each new AI chat three habits. Check facts at the source. Write down what a mistake taught. Keep decisions. It has a start-of-chat hook, a lessons skill and 10 sub agents. 28 tests. | Not applicable | Claude Code, Node.js |
+| **Headless Trading Agent** (private, in paper testing) | A team of AI agents that studies 7 crypto and gold markets and the news. When the team agrees, it sends a buy or sell alert on Telegram with the entry price, take profit and stop loss. It only sends alerts. It never places a trade and holds no exchange keys. It is built to paper trade every signal and log the real result. It has a hard monthly spending cap. 826 tests. | Not applicable | Python, Claude API, Telegram |
 
 For more projects, go to **[motionai.work](https://motionai.work)**.
+
+## How I Build AI Benchmark Tasks
+
+I design coding tasks that test whether a frontier AI model can make a real change to real open-source code.
+In November 2026, two of my tasks passed an independent difficulty test and a staff review.
+
+| Task | Frontier model, 8 tries | Review |
+|---|---|---|
+| 1 | Solved 0 of 8 | Approved |
+| 2 | Solved 1 of 8 | Approved |
+
+How I work:
+
+1. **Start from a real gap.** I find a place where a public library does not match the public standard it follows. I pin it to one commit.
+2. **Use two independent references.** The expected results come from two separate programs that follow the standard. I keep a test case only when both agree.
+3. **Grade by script only.** The tests are hidden, and there are thousands of them. The second task has 14,062. No person judges and no AI grades.
+4. **Test what must change and what must stay.** Some cases check the new behaviour. The rest check behaviour that was already right and must not change. Models build the new rules well. They fail on code they rewrote when they did not need to.
+5. **Grade safely.** Submitted code runs as a user with low rights. The process that judges never loads the code it judges.
+6. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
+7. **No tricks.** Every rule the tests check is written in the task text the model gets.
+
+The task repos stay private, so the tasks stay unspoiled.
 
 ## Work With Me
 
