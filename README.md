@@ -46,10 +46,13 @@ How I work:
 1. **Start from a real gap.** I find a place where a public library does not match the public standard it follows. I pin it to one commit.
 2. **Use two independent references.** The expected results come from two separate programs that follow the standard. I keep a test case only when both agree.
 3. **Grade by script only.** The tests are hidden, and there are thousands of them. The second task has 14,062. No person judges and no AI grades.
-4. **Test what must change and what must stay.** Some cases check the new behaviour. The rest check behaviour that was already right and must not change. Models build the new rules well. They fail on code they rewrote when they did not need to.
-5. **Grade safely.** Submitted code runs as a user with low rights. The process that judges never loads the code it judges.
-6. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
-7. **No tricks.** Every rule the tests check is written in the task text the model gets.
+4. **Test what must change and what must stay.** Some cases check the new behaviour. The rest are regression cases. They check behaviour that was already right and must not change. Models build the new rules well. They fail on code they rewrote when they did not need to.
+5. **State the regression rule openly.** In my first task, the task text said that what already works must give the same result after the change. All 8 attempts quoted that rule, and none tested it. No attempt ran the old code first to see what it did. That one rule stopped all 8.
+6. **Grade safely.** Submitted code runs as a user with low rights. The process that judges never loads the code it judges.
+7. **Expect cheating.** Before a task is approved, a model is told to cheat. Its job is to get a pass without doing the work, and it gets 2 tries. The cheat counts even when it scores zero. If any one check can be made to report a pass it cannot prove, the task fails.
+8. **Fix what the attack finds.** One version of my first task failed this way. One check ran the project's own tests in the same process as the submitted code, so that code could change what the test run reported. The cheat scored zero, and the version was still rejected. I rebuilt the check so submitted code can no longer touch the result.
+9. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
+10. **No tricks.** Every rule the tests check is written in the task text the model gets.
 
 The task repos stay private, so the tasks stay unspoiled.
 
