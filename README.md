@@ -45,7 +45,7 @@ I design hard coding jobs that test whether a frontier AI model can successfuly 
 8. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
 9. **No tricks.** Every rule the tests check is written in the task text the model gets.
 
-The task repos stay private, so the tasks stay unspoiled.
+The task repos stay private, so it stay unspoiled.
 
 ## Work With Me
 
