@@ -8,7 +8,7 @@ I replace the manual repetitive work with reliable AI-powered automation workflo
 ## About Me
 
 - I build automations with n8n, Make.com, Zapier and AI agents
-- I build AI Products for various business usecases.
+- I build AI Software Products for various business usecases.
 - I develop benchmarks to challenge different AI models such as tasks that frontier models can not solve
 - My automations cut the manual work by 98-100%
 - I turn scattered business data into short, clear reports that leaders can act on
@@ -31,12 +31,12 @@ For more projects, go to **[motionai.work](https://motionai.work)**.
 
 ## Work With Me
 
-I'm open to automation projects and contract work. Email me at [leoniel@motionai.work](mailto:leoniel@motionai.work) or message me on [LinkedIn](https://www.linkedin.com/in/leonielhou-orilla-510a48257/).
+I'm open to AI and Automation projects and contract work. Email me at [leoniel@motionai.work](mailto:leoniel@motionai.work) or message me on [LinkedIn](https://www.linkedin.com/in/leonielhou-orilla-510a48257/).
 
 ## Skills
 
 - **Automation:** Workflow Automation, Business Process Automation, CRM Workflow & Management, Email/SMS Sequences
-- **AI:** AI-Powered Agents, RAG Systems, MCPs, AI Prompt Engineering, Chatbot Development
+- **AI:** AI-Powered Agents, AI software, RAG Systems, MCPs, AI Prompt Engineering, Chatbot Development
 - **Integration:** API Integration, Webhooks, OAuth
 - **Reliability:** Error Handling, Technical SOPs, Technical Troubleshooting
 
