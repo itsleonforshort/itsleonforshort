@@ -36,13 +36,6 @@ For more projects, go to **[motionai.work](https://motionai.work)**.
 I design coding tasks that test whether a frontier AI model can make a real change to real open-source code.
 In November 2026, two of my tasks passed an independent difficulty test and a staff review.
 
-| Task | Frontier model, 8 tries | Review |
-|---|---|---|
-| 1 | Solved 0 of 8 | Approved |
-| 2 | Solved 1 of 8 | Approved |
-
-How I work:
-
 1. **Start from a real gap.** I find a place where a public library does not match the public standard it follows. I pin it to one commit.
 2. **Use two independent references.** The expected results come from two separate programs that follow the standard. I keep a test case only when both agree.
 3. **Grade by script only.** The tests are hidden, and there are thousands of them. The second task has 14,062. No person judges and no AI grades.
