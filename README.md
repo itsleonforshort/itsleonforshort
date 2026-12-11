@@ -47,12 +47,11 @@ How I work:
 2. **Use two independent references.** The expected results come from two separate programs that follow the standard. I keep a test case only when both agree.
 3. **Grade by script only.** The tests are hidden, and there are thousands of them. The second task has 14,062. No person judges and no AI grades.
 4. **Test what must change and what must stay.** Some cases check the new behaviour. The rest are regression cases. They check behaviour that was already right and must not change. Models build the new rules well. They fail on code they rewrote when they did not need to.
-5. **State the regression rule openly.** In my first task, the task text said that what already works must give the same result after the change. All 8 attempts quoted that rule, and none tested it. No attempt ran the old code first to see what it did. That one rule stopped all 8.
-6. **Grade safely.** Submitted code runs as a user with low rights. The process that judges never loads the code it judges.
-7. **Expect cheating.** Before a task is approved, a model is told to cheat. Its job is to get a pass without doing the work, and it gets 2 tries. The cheat counts even when it scores zero. If any one check can be made to report a pass it cannot prove, the task fails.
-8. **Fix what the attack finds.** One version of my first task failed this way. One check ran the project's own tests in the same process as the submitted code, so that code could change what the test run reported. The cheat scored zero, and the version was still rejected. I rebuilt the check so submitted code can no longer touch the result.
-9. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
-10. **No tricks.** Every rule the tests check is written in the task text the model gets.
+5. **Write the regression rule in the task text.** The rule says that what already works must give the same result after the change. To follow it, a model has to run the old code first and note what it does. Models often repeat the rule and skip that step.
+6. **Keep the judge apart from the code.** Submitted code runs as a user with low rights and cannot read the tests. The judging process never loads the code it judges, so that code cannot change what the judge reports.
+7. **Expect cheating.** Before a task is approved, a model is told to cheat. Its job is to get a pass without doing the work, and it gets 2 tries. It goes after the grading and looks for one check it can make report a pass. If the model can make one check report a pass it cannot prove, the task fails. This holds even when the cheat scores zero.
+8. **Calibrate on real attempts.** I rebuild each model attempt as a patch from its log. I run them all on the same inputs and look for the mistake they share.
+9. **No tricks.** Every rule the tests check is written in the task text the model gets.
 
 The task repos stay private, so the tasks stay unspoiled.
 
