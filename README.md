@@ -33,7 +33,7 @@ For more projects, go to **[motionai.work](https://motionai.work)**.
 
 ## How I Build AI Benchmark Tasks
 
-I design coding tasks that test whether a frontier AI model can make a real change to real open-source code.
+I design hard coding jobs that test whether a frontier AI model can successfuly solve or not. Each job is a real fix in a real open-source code.
 
 1. **Start from a real gap.** I find a place where a public library does not match the public standard it follows. I pin it to one commit.
 2. **Use two independent references.** The expected results come from two separate programs that follow the standard. I keep a test case only when both agree.
