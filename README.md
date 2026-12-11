@@ -8,11 +8,13 @@ I replace the manual repetitive work with reliable AI-powered automation workflo
 ## About Me
 
 - I build automations with n8n, Make.com, Zapier and AI agents
-- My automations cut the manual work they replace by 98%
+- I build AI Products for various business usecases.
+- I develop benchmarks to challenge different AI models such as tasks that frontier models can not solve
+- My automations cut the manual work by 98-100%
 - I turn scattered business data into short, clear reports that leaders can act on
 - I build safely: read-only access to data sources, no secrets in code, and a human approves every paid AI call
 - Currently learning: newly released AI models, like the Jev AI model
-- Ask me about: workflow automation, AI agents, CRM automation, reporting automation
+- Ask me about: Workflow automation, AI agents, AI product modeling, CRM and reporting automation
 
 ## Featured Projects
 
